@@ -6,7 +6,6 @@ project.lock.json
 nupkg/
 
 # Visual Studio Code
-.vscode
 
 # Rider
 .idea
@@ -45,3 +44,4 @@ package.json
 package-lock.json
 tests/TestResults/**
 myparams.json
+config.bat
